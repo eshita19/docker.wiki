@@ -11,7 +11,10 @@
      3. _docker container stop <container id>_ - Stops the running container.
      4. _docker container ls_ - Lists all the docker running containers.
      5. _docker container ls -a_ - Lists all the docker containers. 
-     4. _docker container logs <docker id/name>_ : Gets the logs of the container.
-     5. _docker container top <docker id/name>_ : Get the list of process run by the container
-     5. _docker container --help _: Gets all the subcommands.
+     6. _docker container logs <docker id/name>_ : Gets the logs of the container.
+     7. _docker container top <docker id/name>_ : Get the list of process run by the container
+     8. _docker container --help_: Gets all the subcommands.
+     9. _docker container rm -f <container id>_ :  Removes the docker container.
+     
+
  
