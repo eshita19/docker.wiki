@@ -15,6 +15,8 @@
      7. _docker container top <docker id/name>_ : Get the list of process run by the container
      8. _docker container --help_: Gets all the subcommands.
      9. _docker container rm -f <container id>_ :  Removes the docker container.
+     10. _docker container stats_ : Gives the statistics of all the container running like CPU utilization.
+     11. _docker container inspect_: Details of one container config.
      
 
  
