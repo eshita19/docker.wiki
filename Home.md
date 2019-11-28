@@ -7,7 +7,8 @@
   2. **docker info** - Information regarding the docker engine.
   3. **docker container commands** - 
      1. _docker container run --publish 80:80 nginx_ - Downloads the latest docker image and runs it. The publish option is to map traffic of local port 80 to docker container port 80. The process runs in foreground.
-     2. _docker container run --publish 80:80 --detach --name webhost -e envprop=abcd nginx_ - Runs the docker container in background by returning the container id. The container name will be webhost.Using -e option pass env variable.
+     2. _docker container run --publish(-p) 
+80:80 --detach(-d) --name webhost -e envprop=abcd nginx_ - Runs the docker container in background by returning the container id. The container name will be webhost.Using -e option pass env variable.
      3. _docker container stop <container id>_ - Stops the running container.
      4. _docker container ls_ - Lists all the docker running containers.
      5. _docker container ls -a_ - Lists all the docker containers. 
@@ -17,6 +18,9 @@
      9. _docker container rm -f <container id>_ :  Removes the docker container.
      10. _docker container stats_ : Gives the statistics of all the container running like CPU utilization.
      11. _docker container inspect_: Details of one container config.
+     12. _docker container -it run nginx bash_: Runs the container in interactive mode. Opens a bash to nginx container.
+    13. _docker container -it exec nginx bash_: Opens an interactive shell to running container.
+    14. _docker 
      
 
  
