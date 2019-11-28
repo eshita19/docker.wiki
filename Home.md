@@ -21,7 +21,11 @@
      12. _docker container -it run nginx bash_: Runs the container in interactive mode. Opens a bash to nginx container.
      13. _docker container -it exec nginx bash_: Opens an interactive shell to running container.
      14. _docker container -ai start nginx_: run a container with image name nginx in interactive shell mode.
-  4.**docker network commands**: Docker container resides in virtual private network. It communicates to the physical network using the port specified in publish option. Default docker network is bridge or docker0. It is better to group related containers into a private network.
+
+ 4. **docker network commands**: Docker container resides in virtual private network. It communicates to the physical network using the port specified in publish option. Default docker network is bridge or docker0. It is better to group related containers into a private network.
+    1. _docker container port <container name>_: lists the container port within docker engine.
+    2. _docker network ls_: lists all the private networks present in docker.
+    3. _docker network create --driver <driver name>:
     
      
 
