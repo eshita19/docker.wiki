@@ -19,7 +19,8 @@
      10. _docker container stats_ : Gives the statistics of all the container running like CPU utilization.
      11. _docker container inspect_: Details of one container config.
      12. _docker container -it run nginx bash_: Runs the container in interactive mode. Opens a bash to nginx container.
-    13. _docker container -it exec nginx bash_: Opens an interactive shell to running container.
+     13. _docker container -it exec nginx bash_: Opens an interactive shell to running container.
+     14. _docker container -ai start nginx_: run a container with image name nginx in interactive shell mode.
     
      
 
