@@ -28,6 +28,8 @@
     3. _docker network create --driver <driver name>_: Creates a private network for the given driver name.
     4. _docker network inspect <network name>_: get the details of a network. It also lists all containers within that network.
     5. _docker network connect/disconnect <network name><container name>_: Connect/disxoonect a container to a network.
+    6. docker DNS: docker assigns a default host name to each container which will be the container name. Hence we need to depend on the container IP for communication.
+docker exec container -it my_nginx ping nginx2
     
      
 
