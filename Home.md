@@ -25,7 +25,9 @@
  4. **docker network commands**: Docker container resides in virtual private network. It communicates to the physical network using the port specified in publish option. Default docker network is bridge or docker0. It is better to group related containers into a private network.
     1. _docker container port <container name>_: lists the container port within docker engine.
     2. _docker network ls_: lists all the private networks present in docker.
-    3. _docker network create --driver <driver name>:
+    3. _docker network create --driver <driver name>_: Creates a private network for the given driver name.
+    4. _docker network inspect <network name>_: get the details of a network. It also lists all containers within that network.
+    5. _docker network connect/disconnect <network name><container name>_: Connect/disxoonect a container to a network.
     
      
 
