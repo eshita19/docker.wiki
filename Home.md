@@ -33,7 +33,7 @@ docker exec container -it my_nginx ping nginx2
 
 5. **docker image** : All the official and other public images are available in https://hub.docker.com/.
     1. _Download image_: docker pull <image name> : <tag>. If tag is not provided it will download default image.
-    2. _docker image history <image name>_ : Shows all layers of image. An image consist of multiple layers. Each layer has a unique sha key for identification and is stored only once in local cache. If we try to download another image which contains a layer already present in local cache, it will not be downloaded. When we run a container it creates a read-write layer over the image. If any customisation is done in container, a copy of file from image is created in the container.
+    2. _docker image history <image name>_ : Shows all layers of image. An image consist of multiple layers. Each layer has a unique sha key for identification and is stored only once in local cache. If we try to download another image which contains a layer already present in local cache, it will not be downloaded. For example two docker images might be referring to mysql layer for DB connectivity. When we run a container it creates a read-write layer over the image. If any customisation is done in container, a copy of file from image is created in the container.
     3. _docker image inspect <image name>_ : Displays the details about the image like id, author, default env variable and command line args.
      
   
