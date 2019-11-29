@@ -30,6 +30,10 @@
     5. _docker network connect/disconnect <network name><container name>_: Connect/disxoonect a container to a network.
     6. docker DNS: docker assigns a default host name to each container which will be the container name. Hence we need to depend on the container IP for communication.
 docker exec container -it my_nginx ping nginx2
+
+5. **docker image** : All the official and other public images are available in https://hub.docker.com/.
+    1. Download image: docker pull <image name:tag>. If tag is not provided it will download default image.
+
     
      
 
