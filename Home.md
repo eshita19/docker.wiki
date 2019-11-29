@@ -23,18 +23,18 @@
      14. _docker container -ai start nginx_: run a container with image name nginx in interactive shell mode.
 
  4. **docker network commands**: Docker container resides in virtual private network. It communicates to the physical network using the port specified in publish option. Default docker network is bridge or docker0. It is better to group related containers into a private network.
-    1. _docker container port <container name>_: lists the container port within docker engine.
+    1. _docker container port container_name_: lists the container port within docker engine.
     2. _docker network ls_: lists all the private networks present in docker.
-    3. _docker network create --driver <driver name>_: Creates a private network for the given driver name.
-    4. _docker network inspect <network name>_: get the details of a network. It also lists all containers within that network.
-    5. _docker network connect/disconnect <network name><container name>_: Connect/disxoonect a container to a network.
+    3. _docker network create --driver driver_name_: Creates a private network for the given driver name.
+    4. _docker network inspect network_name_: get the details of a network. It also lists all containers within that network.
+    5. _docker network connect/disconnect network_name container_name>_: Connect/disxoonect a container to a network.
     6. docker DNS: docker assigns a default host name to each container which will be the container name. Hence we need to depend on the container IP for communication.
 docker exec container -it my_nginx ping nginx2
 
 5. **docker image** : All the official and other public images are available in https://hub.docker.com/.
-    1. _Download image_: docker pull <image name> : <tag>. If tag is not provided it will download default image.
-    2. _docker image history <image name>_ : Shows all layers of image. An image consist of multiple layers. Each layer has a unique sha key for identification and is stored only once in local cache. If we try to download another image which contains a layer already present in local cache, it will not be downloaded. For example two docker images might be referring to mysql layer for DB connectivity. When we run a container it creates a read-write layer over the image. If any customisation is done in container, a copy of file from image is created in the container.
-    3. _docker image inspect <image name>_ : Displays the details about the image like id, author, default env variable and command line args.
+    1. _Download image_: docker pull image_name : tag. If tag is not provided it will download default image.
+    2. _docker image history image_name_ : Shows all layers of image. An image consist of multiple layers. Each layer has a unique sha key for identification and is stored only once in local cache. If we try to download another image which contains a layer already present in local cache, it will not be downloaded. For example two docker images might be referring to mysql layer for DB connectivity. When we run a container it creates a read-write layer over the image. If any customisation is done in container, a copy of file from image is created in the container.
+    3. _docker image inspect image_name_ : Displays the details about the image like id, author, default env variable and command line args.
     4. _docker image tag existing_image_reponame:tag new_image_reponame:tag_ : Creates another tag for existing image. The image id remains same. The new image repo name should contain username/reponame. Only public repos don't have user name and are at root.
     5. _Pushing an image to docker hub_: 
           1. docker login : Prompts to enter docker username and password. It is then saved in machine's .profile.
