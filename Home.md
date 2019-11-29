@@ -39,6 +39,8 @@ docker exec container -it my_nginx ping nginx2
     5. _Pushing an image to docker hub_: 
           1. docker login : Prompts to enter docker username and password. It is then saved in machine's .profile.
           2. docker image push image_reponame:tag
+
+6. **Docker File**: Ref: https://docs.docker.com/engine/reference/builder/
      
   
 
