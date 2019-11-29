@@ -41,6 +41,8 @@ docker exec container -it my_nginx ping nginx2
           2. docker image push image_reponame:tag
 
 6. **Docker File**: Ref: https://docs.docker.com/engine/reference/builder/
+    - The Docker file should be named as "Dockerfile". It contains a set of commands. Each command creates layer in image. The resultant output is an image.
+    - _docker build -f /Users/emathur/Documents/docker/sample1/Dockerfile -t eshita19/sample1 ._ : This command builds an image using the Dockerfile specified with -f option. The repo name and tag will be specified using -t option.
      
   
 
