@@ -32,7 +32,7 @@
 docker exec container -it my_nginx ping nginx2
 
 5. **docker image** : All the official and other public images are available in https://hub.docker.com/.
-    1. _Download image_: docker pull <image name:tag> . If tag is not provided it will download default image.
+    1. _Download image_: docker pull <image name>:<tag>. If tag is not provided it will download default image.
 
     
      
