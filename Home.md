@@ -43,6 +43,9 @@ docker exec container -it my_nginx ping nginx2
 6. **Docker File**: Ref: https://docs.docker.com/engine/reference/builder/
     - The Docker file should be named as "Dockerfile". It contains a set of commands. Each command creates layer in image. The resultant output is an image.
     - _docker build -f /Users/emathur/Documents/docker/sample1/Dockerfile -t eshita19/sample1 ._ : This command builds an image using the Dockerfile specified with -f option. The repo name and tag will be specified using -t option.
+    - Docker File commands:
+          - _FROM imagename:tag AS customname_: The FROM instruction initializes a new build stage and sets the Base Image for subsequent instructions. 
+          - _ARG a=b_ : Initializes a variable which will be available only for image build but not for running container. We can use ARG using '${a}' in next instruction. In order to use it again in subsequent line define it as 'ARG a' again. Change the value dynamically thru command line by using 'docker build .... --build-arg a=c'.
      
   
 
