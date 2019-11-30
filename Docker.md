@@ -46,7 +46,10 @@ docker exec container -it my_nginx ping nginx2
     - Docker File commands:
          1. _FROM imagename:tag AS customname_: The FROM instruction initializes a new build stage and sets the Base Image for subsequent instructions. 
          2. _ARG a=b_ : Initializes a variable which will be available only for image build but not during container run. We can use ARG using '${a}' in next instruction. In order to use it again in subsequent line define it as 'ARG a' again. Change the value dynamically thru command line by using 'docker build .... --build-arg a=c'.
-         3. _RUN mkdir -p /opt/emathur_ : Runs a command only during image build but not during container run.
+         3. _ENV a=b_ : Initializes a variable which will be avilable duirng container runtime as well.
+         4. _RUN mkdir -p /opt/emathur_ : Runs a command only during image build but not during container run.
+         5. _CMD echo "Hi"_ : Runs a command only during container run. There can only be single command stmt in entire docker file.
+      
      
   
 
