@@ -51,6 +51,8 @@ docker exec container -it my_nginx ping nginx2
          5. _CMD echo "Hi"_ : Runs a command only during container run. There can only be single command stmt in entire docker file. If multiple CMD are present last one will be considered.
          6. _LABEL a="b"_ : The LABEL instruction adds metadata to an image. A LABEL is a key-value pair. 
          7. _EXPOSE port [port/protocol...]_: The EXPOSE instruction informs Docker that the container listens on the specified network ports at runtime. To actually publish the port when running the container, use the -p flag.
+         8. _ADD/COPY hom* /mydir/_: COPY takes in a src and destination. It only lets you copy in a local file or directory from your host (the machine building the Docker image) into the Docker image itself.
+ADD lets you do that too, but it also supports 2 other sources. First, you can use a URL instead of a local file / directory. Secondly, you can extract a tar file from the source directly into the destination.
 
       
      
