@@ -53,6 +53,7 @@ docker exec container -it my_nginx ping nginx2
          7. _EXPOSE port [port/protocol...]_: The EXPOSE instruction informs Docker that the container listens on the specified network ports at runtime. To actually publish the port when running the container, use the -p flag.
          8. _ADD/COPY hom* /mydir/_: COPY takes in a src and destination. It only lets you copy in a local file or directory from your host (the machine building the Docker image) into the Docker image itself.
 ADD lets you do that too, but it also supports 2 other sources. First, you can use a URL instead of a local file / directory. Secondly, you can extract a tar file from the source directly into the destination.
+         9. _WORKDIR /usr/local_: Change directory to /usr/local. Always use this before COPY or ADD.
 
       
      
