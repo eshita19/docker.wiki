@@ -50,7 +50,7 @@ docker exec container -it my_nginx ping nginx2
          4. _RUN mkdir -p /opt/emathur_ : Runs a command only during image build but not during container run.
          5. _CMD echo "Hi"_ : Runs a command only during container run. There can only be single command stmt in entire docker file. If multiple CMD are present last one will be considered.
          6. _LABEL a="b"_ : The LABEL instruction adds metadata to an image. A LABEL is a key-value pair. 
-         7. _EXPOSE port [port/protocol...]_
+         7. _EXPOSE port [port/protocol...]_: The EXPOSE instruction informs Docker that the container listens on the specified network ports at runtime. To actually publish the port when running the container, use the -p flag.
 
       
      
