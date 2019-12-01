@@ -55,6 +55,8 @@ docker exec container -it my_nginx ping nginx2
 ADD lets you do that too, but it also supports 2 other sources. First, you can use a URL instead of a local file / directory. Secondly, you can extract a tar file from the source directly into the destination.
          9. _WORKDIR /usr/local_: Change directory to /usr/local. Always use this before COPY or ADD.
 
+7. ** Docker lifetime and persistent data **:
+
       
      
   
