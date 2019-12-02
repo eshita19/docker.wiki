@@ -59,7 +59,7 @@ ADD lets you do that too, but it also supports 2 other sources. First, you can u
 7. **Docker lifetime and persistent data**:
     - **Docker Volume** : Volumes are persisted even if the container is stopped.
         - docker container run -d --name mysql1 -v host-dir/volume-name:volume-dir-in-container mysql.
-          - host-dir : The absolute path of directory in host system which is exact replica of volume.
+          - host-dir/Bind mount : The absolute path of directory in host system which is exact replica of volume.
           - volume name: If a absolute path is not present, provide name to volume.
           - volume-dir-in-container: Absolute path of volume inside container.
         - docker volume ls : lists all volumes
