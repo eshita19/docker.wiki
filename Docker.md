@@ -76,6 +76,9 @@ ADD lets you do that too, but it also supports 2 other sources. First, you can u
          - arg1: val1
    - image: imagename:tag (The resultant image name and tag)
    - container_name: The name of the container which comes up.
+   - CACHE_FROM: A list of images that the engine uses for cache resolution.
+   - labels: Add metadata to the resulting image.
+   - 
                 
         
 
