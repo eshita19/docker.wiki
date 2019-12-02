@@ -79,6 +79,11 @@ ADD lets you do that too, but it also supports 2 other sources. First, you can u
    - CACHE_FROM: A list of images that the engine uses for cache resolution.
    - labels: Add metadata to the resulting image.
    - depends_on : Lists the images which should be build before this image.
+   - ports: Specify the exposed ports.
+   - networks: specify the network cluster container should be part of.
+   - volumes: specify the volume and bind mounts.
+   - entrypoint: override default entry point.
+   - environment: add environment variables.  
                 
         
 
