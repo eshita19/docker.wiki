@@ -65,6 +65,7 @@ ADD lets you do that too, but it also supports 2 other sources. First, you can u
         - docker volume ls : lists all volumes
         - docker volume inspect mysql-db : Info regarding mysql-db named volume.
         - docker volume create: Creates a volume. we can specify the driver.
+8. **Docker compose**:https://takacsmark.com/docker-compose-tutorial-beginners-by-example-basics/
         
 
       
