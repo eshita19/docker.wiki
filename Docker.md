@@ -68,12 +68,13 @@ ADD lets you do that too, but it also supports 2 other sources. First, you can u
 8. **Docker compose**:https://takacsmark.com/docker-compose-tutorial-beginners-by-example-basics/, https://docs.docker.com/compose/compose-file/
         - version : Version of docker compose to use. Mentioned in quotes. eg: version: "3.3"
         - build : Build is to specify the config used to build an image.
-          - build : ./ (Build the image from current directory's docker file)
-          - `build:
-              context: ./
-              dockerfile: Dockerfile
-              args:
-                 arg1: val1`
+             1. build : ./ (Build the image from current directory's docker file)
+             2. `build:
+                    context: ./
+                    dockerfile: Dockerfile
+                    args:
+                       arg1: val1`
+                
         
 
       
