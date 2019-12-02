@@ -54,8 +54,18 @@ docker exec container -it my_nginx ping nginx2
          8. _ADD/COPY hom* /mydir/_: COPY takes in a src and destination. It only lets you copy in a local file or directory from your host (the machine building the Docker image) into the Docker image itself.
 ADD lets you do that too, but it also supports 2 other sources. First, you can use a URL instead of a local file / directory. Secondly, you can extract a tar file from the source directly into the destination.
          9. _WORKDIR /usr/local_: Change directory to /usr/local. Always use this before COPY or ADD.
+         20. _VOLUME mysql-db:/data_ : Creates a volume.
 
-7. ** Docker lifetime and persistent data **:
+7. **Docker lifetime and persistent data**:
+    - **Docker Volume** : Volumes are persisted even if the container is stopped.
+        - docker container run -d --name mysql1 -v host-dir/volume-name:volume-dir-in-container mysql.
+          - host-dir : The absolute path of directory in host system which is exact replica of volume.
+          - volume name: If a absolute path is not present, provide name to volume.
+          - volume-dir-in-container: Absolute path of volume inside container.
+        - docker volume ls : lists all volumes
+        - docker volume inspect mysql-db : Info regarding mysql-db named volume.
+        - docker volume create: Creates a volume. we can specify the driver.
+        
 
       
      
