@@ -66,14 +66,16 @@ ADD lets you do that too, but it also supports 2 other sources. First, you can u
         - docker volume inspect mysql-db : Info regarding mysql-db named volume.
         - docker volume create: Creates a volume. we can specify the driver.
 8. **Docker compose**:https://takacsmark.com/docker-compose-tutorial-beginners-by-example-basics/, https://docs.docker.com/compose/compose-file/
-        - version : Version of docker compose to use. Mentioned in quotes. eg: version: "3.3"
-        - build : Build is to specify the config used to build an image.
-             1. build : ./ (Build the image from current directory's docker file)
-             2. `build:
-                    context: ./
-                    dockerfile: Dockerfile
-                    args:
-                       arg1: val1`
+   - version : Version of docker compose to use. Mentioned in quotes. eg: version: "3.3"
+   - build : Build is to specify the config used to build an image.
+     - build : ./ (Build the image from current directory's docker file)
+     - build:
+       - context: ./ (Path of docker file)
+       - dockerfile: Dockerfile (Docker file name)
+       - args: (Arg passed to during docker image built)
+         - arg1: val1
+   - image: imagename:tag (The resultant image name and tag)
+   - container_name: The name of the container which comes up.
                 
         
 
